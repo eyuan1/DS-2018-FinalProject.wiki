@@ -1,0 +1,1 @@
+Okay so now the code recursively gets all the followers (of accounts that aren't private). I think if you make sure you set count to 200 then we shouldn't reach our request limit with 1 run (however maybe for multiple runs don't test carelessly or else you'll have to wait to make more requests). We could also start storing the data or looking into tweets from the users.
